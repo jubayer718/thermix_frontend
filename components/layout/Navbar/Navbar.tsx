@@ -1,6 +1,7 @@
 'use client';
 
 import { Button } from "@/components/ui/button";
+import { ModeToggle } from "@/components/ui/mode/mode_Toggler";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
@@ -25,7 +26,8 @@ const Navbar = () => {
         </ul>
         
         {/* profile */}
-        <div>
+          <div className="flex items-center lg:gap-6">
+            <ModeToggle/>
           <Button variant={"outline"} className="cursor-pointer rounded-full w-10 h-10 p-0">
             <img className="w-auto h-auto rounded-full" src="https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_640.png" alt="profile image" />
           </Button>
