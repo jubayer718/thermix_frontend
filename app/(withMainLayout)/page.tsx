@@ -1,12 +1,12 @@
+import Hero from "@/components/layout/Hero/Hero";
 
 
-export default function Home() {
+export default async function Home () {
   
   return (
     <div>
-   
-      <h1>this is home page
-      </h1>
+     <Hero/>
+     
     </div>
   );
 }

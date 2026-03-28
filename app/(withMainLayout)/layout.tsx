@@ -5,7 +5,7 @@ const layout = ({children}: {children: React.ReactNode}) => {
   return (
     <div>
       <Navbar />
-      <main className=''>
+      <main className='w-11/12 mx-auto'>
           {children}
     </main>
     </div>
