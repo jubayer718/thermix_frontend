@@ -37,7 +37,7 @@ const Hero = () => {
     },
   ]
   return (
-    <div className="w-full h-96">
+    <section className="w-full h-96">
       <Swiper
         loop={true}
         speed={800}
@@ -59,13 +59,13 @@ const Hero = () => {
        {
           slides.map((item, index) => (
             <SwiperSlide key={index}>
-              <img className='w-full max-h-[450px]' src={item.img} alt={item.alt} />
+              <img className='w-full max-h-[450px] opacity-70' src={item.img} alt={item.alt} />
             </SwiperSlide>
           ))
         }
 
       </Swiper>
-    </div>
+    </section>
   );
 };
 
